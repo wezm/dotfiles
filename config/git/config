@@ -29,6 +29,8 @@
 	attributesfile = /home/wmoore/.config/git/attributes
 [mergetool]
 	keepBackup = false
+[mergetool "meld"]
+	useAutoMerge = true
 [push]
 	default = tracking
 	recurseSubmodules = check
