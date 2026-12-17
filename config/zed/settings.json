@@ -7,30 +7,58 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu. ->
 {
+  "experimental": {
+    "permissions": {
+      "management": "ask",
+      "default": "prompt",
+    },
+  },
   // "ui_font_size": 14,
+  "edit_predictions": {
+    "mode": "subtle",
+  },
+  "icon_theme": "Zed (Default)",
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
   "telemetry": {
     "diagnostics": true,
-    "metrics": true
+    "metrics": true,
   },
   "languages": {
     "Markdown": {
-      "show_edit_predictions": false
-    }
-  },
-  "agent": {
-    "default_model": {
-      "provider": "anthropic",
-      "model": "claude-sonnet-4-latest"
+      "show_edit_predictions": false,
     },
   },
-  "theme": "One Dark",
+  "agent": {
+    "dock": "right",
+    "default_model": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-latest",
+    },
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
   "ui_font_family": "Adwaita Sans",
   "scroll_sensitivity": 1.4,
   "buffer_font_size": 13,
   "buffer_font_family": "PragmataPro Mono Liga",
   "buffer_font_features": {
     // Enable ligatures (doesn't work on Linux yet: https://github.com/zed-industries/zed/issues/12176)
-    "calt": true
+    "calt": true,
   },
   // "tab_size": 8,
   "buffer_line_height": "standard",
